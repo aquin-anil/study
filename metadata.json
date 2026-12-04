@@ -1,0 +1,6 @@
+{
+  "name": "Studora",
+  "description": "Learn Together. Share Knowledge. Grow Together. A collaborative notes-sharing and study platform for Class 6-12 students across Kerala State (SCERT), CBSE, and ICSE.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
